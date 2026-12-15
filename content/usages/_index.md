@@ -12,7 +12,8 @@ hero:
     src: https://res.cloudinary.com/uncinq/image/upload/v1758117383/549.Medical-Check-up_aeuhol.svg
 blocks:
   - type: editorial
-    direction: rtl
+    ui:
+      direction: rtl
     surtitle: Création site internet
     title: Cabinet dentaire et d’orthodontie
     text: Valorisez votre cabinet dentaire avec un site moderne présentant votre équipe et vos soins.
@@ -22,7 +23,8 @@ blocks:
       text: Créer un site internet pour cabinet dentaire
       url: ./creation-site-internet-cabinet-dentaire-orthodontie/
   - type: editorial
-    direction: ltr
+    ui:
+      direction: ltr
     surtitle: Création site internet
     title: Cabinet médical
     text: Présentez votre cabinet de médecine générale ou spécialisée en toute simplicité.
@@ -32,7 +34,8 @@ blocks:
       text: Créer un site internet pour cabinet médical
       url: ./creation-site-internet-cabinet-medical/
   - type: editorial
-    direction: rtl
+    ui:
+      direction: rtl
     surtitle: Création site internet
     title: Cabinet d’ophtalmologie
     text: Une solution dédiée aux ophtalmologues et orthoptistes pour informer leurs patients.
@@ -42,7 +45,8 @@ blocks:
       text: Créer un site internet pour cabinet d’ophtalmologie
       url: ./creation-site-internet-cabinet-ophtalmologie/
   - type: editorial
-    direction: ltr
+    ui:
+      direction: ltr
     surtitle: Création site internet
     title: Cabinet de rééducation et kinésithérapie
     text: Valorisez votre cabinet de rééducation avec un site moderne présentant votre équipe et vos soins.
@@ -52,7 +56,8 @@ blocks:
       text: Créer un site internet pour cabinet de rééducation
       url: ./creation-site-internet-cabinet-reeducation-kinesitherapie/
   - type: editorial
-    direction: rtl
+    ui:
+      direction: rtl
     surtitle: Création site internet
     title: Clinique de chirurgie spécialisée
     text: Une plateforme web premium pour une clinique d'excellence (esthétique, sport, dos...).
@@ -62,7 +67,8 @@ blocks:
       text: Créer un site internet pour clinique spécialisée
       url: ./creation-site-internet-clinique-specialisee/
   - type: editorial
-    direction: ltr
+    ui:
+      direction: ltr
     surtitle: Création site internet
     title: Pharmacie d'officine
     text: Valorisez les services de votre officine (gardes, click & collect, conseils santé) auprès de votre patientèle locale.
@@ -72,7 +78,8 @@ blocks:
       text: Créer un site internet pour pharmacie
       url: ./creation-site-internet-pharmacie/
   - type: editorial
-    direction: rtl
+    ui:
+      direction: rtl
     surtitle: Création site internet
     title: Laboratoire d'analyses médicales
     text: 'Facilitez le parcours de vos patients : horaires, points de prélèvement et préparation aux examens.'
@@ -82,7 +89,8 @@ blocks:
       text: Créer un site internet pour laboratoire d'analyses
       url: ./creation-site-internet-laboratoire-analyses-medicales/
   - type: editorial
-    direction: ltr
+    ui:
+      direction: ltr
     surtitle: Création site internet
     title: Infirmier libéral
     text: Soyez trouvé par les patients de votre secteur et présentez vos soins à domicile.
@@ -92,7 +100,8 @@ blocks:
       text: Créer un site internet pour infirmier libéral
       url: ./creation-site-internet-infirmier-liberal/
   - type: editorial
-    direction: rtl
+    ui:
+      direction: rtl
     surtitle: Création site internet
     title: Cabinet et clinique vétérinaire
     text: Rassurez les propriétaires d'animaux et valorisez vos soins, vos spécialités et vos urgences.

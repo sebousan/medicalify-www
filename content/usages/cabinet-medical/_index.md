@@ -20,24 +20,24 @@ hero:
     src: https://res.cloudinary.com/uncinq/image/upload/v1759305747/website_fyqtjp.png
 blocks:
   - type: informations
+    ui:
+      column: 4
     heading:
       surtitle: Clarté et accessibilité
       title: Votre cabinet médical en ligne
       text: Donnez les informations essentielles à vos patients et présentez vos spécialités médicales.
-    column: 4
     items:
       - title: Spécialités médicales
         text: Détaillez vos domaines d'expertise pour que les patients trouvent la réponse à leurs besoins de santé.
         icon: heart-pulse
       - title: Équipe médicale
         text: Présentez les praticiens et le personnel de santé pour humaniser votre plateforme digitale.
-        icon: people
+        icon: users
       - title: Informations pratiques
         text: Horaires, accès (plan, parking, transports), numéros d'urgence... Tout pour faciliter la venue de vos patients.
-        icon: info-circle
+        icon: info
 
   - type: cta
-    background: false
     heading:
       surtitle: En savoir plus ?
       title: Modernisez l'image de votre cabinet médical
@@ -48,10 +48,11 @@ blocks:
         text: Nous contacter
 
   - type: faq
+    ui:
+      theme: light
     heading:
       surtitle: FAQ
       title: Questions sur la création de site pour cabinet médical
-    background: true
     items:
       - summary: Un site web est-il utile pour un médecin généraliste ?
         text: Oui, cela permet de réduire les appels téléphoniques pour des questions simples (horaires, accès) et de rassurer les nouveaux patients sur votre pratique.

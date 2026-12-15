@@ -20,24 +20,24 @@ hero:
     src: https://res.cloudinary.com/uncinq/image/upload/v1759305747/website_fyqtjp.png
 blocks:
   - type: informations
+    ui:
+      column: 4
     heading:
       surtitle: Mouvement et soin
       title: Votre expertise en rééducation
       text: Présentez vos techniques de soin et votre approche thérapeutique.
-    column: 4
     items:
       - title: Pathologies traitées
         text: Sport, rhumatologie, pédiatrie... détaillez vos spécialités pour orienter vos patients.
-        icon: clipboard2-pulse
+        icon: clipboard-plus
       - title: Équipements du cabinet
         text: Présentez votre plateau technique (ondes de choc, cryothérapie, balnéo) pour valoriser votre offre.
-        icon: pc-display-horizontal
+        icon: computer
       - title: Informations d'accès
         text: Localisation, accès PMR, parkings... facilitez l'arrivée de vos patients en situation de mobilité réduite.
-        icon: geo-alt
+        icon: map-pin
 
   - type: cta
-    background: false
     heading:
       surtitle: En savoir plus ?
       title: Donnez un nouvel élan à votre cabinet de rééducation
@@ -48,10 +48,11 @@ blocks:
         text: Nous contacter
 
   - type: faq
+    ui:
+      theme: light
     heading:
       surtitle: FAQ
       title: Questions sur la création de site pour kinés et ostéos
-    background: true
     items:
       - summary: Pourquoi un kiné ou un ostéo a besoin d'un site web ?
         text: Pour présenter ses spécialités, expliquer ses techniques et faciliter le référencement local dans sa ville d'exercice.

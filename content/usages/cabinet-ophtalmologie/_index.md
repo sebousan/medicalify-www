@@ -20,27 +20,27 @@ hero:
     src: https://res.cloudinary.com/uncinq/image/upload/v1759305747/website_fyqtjp.png
 blocks:
   - type: informations
+    ui:
+      column: 4
     heading:
       surtitle: Expertise visuelle
       title: Votre expertise mise en avant
       text: Détaillez vos domaines d'intervention et votre matériel de pointe pour rassurer vos patients.
-    column: 4
     items:
       - title: Pathologies et soins
         text: Chirurgie de la cataracte, glaucome, DMLA, chirurgie réfractive... Informez vos patients sur vos traitements.
         icon: eye
       - title: Plateau technique
         text: Topographie, OCT, lasers… Valorisez vos investissements technologiques pour des diagnostics précis.
-        icon: pc-display-horizontal
+        icon: computer
       - title: Prise en charge orthoptique
         text: Si votre cabinet propose des bilans orthoptiques ou de la rééducation, mettez-le en avant.
-        icon: eyeglasses
+        icon: glasses
       - title: Informations d'accès
         text: Localisation, accès PMR, parkings…
-        icon: geo-alt
+        icon: map-pin
 
   - type: cta
-    background: false
     heading:
       surtitle: En savoir plus ?
       title: Donnez de la visibilité à votre cabinet d'ophtalmologie
@@ -51,10 +51,11 @@ blocks:
         text: Nous contacter
 
   - type: faq
+    ui:
+      theme: light
     heading:
       surtitle: FAQ
       title: Questions sur la création de site pour ophtalmologues
-    background: true
     items:
       - summary: Comment le site améliore-t-il le parcours patient ?
         text: En expliquant les examens à l'avance et en fournissant les consignes (ex. ne pas porter de lentilles), vous préparez mieux vos patients à leur rendez-vous.

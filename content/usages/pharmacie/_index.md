@@ -21,27 +21,27 @@ hero:
     src: https://res.cloudinary.com/uncinq/image/upload/v1759305747/website_fyqtjp.png
 blocks:
   - type: informations
+    ui:
+      column: 4
     heading:
       surtitle: Service et proximité
       title: Votre officine en ligne
       text: Informez votre patientèle sur vos services et vos horaires en temps réel.
-    column: 4
     items:
       - title: Services de l'officine
         text: Click & collect, livraison à domicile, location de matériel médical... présentez vos services pratiques.
         icon: truck
       - title: Horaires et gardes
         text: Affichez vos horaires d'ouverture et vos périodes de garde, mis à jour en un clic.
-        icon: clock-history
+        icon: rotate-cw-clock
       - title: Conseils et prévention
         text: Vaccination, sevrage tabagique, bilans de prévention... valorisez vos missions de santé publique.
         icon: heart
       - title: Informations pratiques
         text: Plan d'accès, parkings et moyens de contact rapides pour rester toujours joignable.
-        icon: geo-alt
+        icon: map-pin
 
   - type: cta
-    background: false
     heading:
       surtitle: En savoir plus ?
       title: Donnez de la visibilité à votre pharmacie
@@ -52,10 +52,11 @@ blocks:
         text: Nous contacter
 
   - type: faq
+    ui:
+      theme: light
     heading:
       surtitle: FAQ
       title: Questions sur la création de site pour pharmacie
-    background: true
     items:
       - summary: Pourquoi créer un site internet pour ma pharmacie ?
         text: Un site permet d'afficher vos horaires, vos gardes et vos services, et d'améliorer votre référencement local pour être trouvé par les patients de votre quartier.

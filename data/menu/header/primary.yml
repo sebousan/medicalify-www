@@ -14,7 +14,7 @@ links:
       - title: Voir l’ensemble des professions
         text: Création de site internet pour tous les professionnels de santé
         url: /usages/
-  
+
   - title: Avantages
     url: /les-avantages/
     links:
@@ -25,7 +25,7 @@ links:
         text: Grâce à un site Web éco-conçu !
         url: /les-avantages/eco-conception/
       - title: Sécurité maximale
-        text: Pas de piratage possible
+        text: Beaucoup moins exposé au piratage
         url: /les-avantages/securite-maximale/
       - title: Accessible à tous
         text: Même aux personnes en situation de handicap

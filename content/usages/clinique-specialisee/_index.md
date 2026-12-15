@@ -19,27 +19,27 @@ hero:
     src: https://res.cloudinary.com/uncinq/image/upload/v1759305747/website_fyqtjp.png
 blocks:
   - type: informations
+    ui:
+      column: 4
     heading:
       surtitle: Excellence chirurgicale
       title: L'image de votre clinique
       text: Communiquez sur la qualité de vos soins et votre infrastructure de pointe.
-    column: 4
     items:
       - title: Pôles d'excellence
         text: Détaillez vos unités de soin (blocs, réanimation, ambulatoire) et vos spécialités chirurgicales.
         icon: hospital
       - title: Équipe de praticiens
         text: Mettez en avant le curriculum et l'expertise de vos chirurgiens et spécialistes.
-        icon: person-workspace
+        icon: user-round-stethoscope
       - title: Sécurité et Qualité
         text: Communiquez sur vos certifications, protocoles d'hygiène et la sécurité des soins.
-        icon: check-circle
+        icon: circle-check
       - title: Informations d'accès
         text: Localisation, accès PMR, parkings... facilitez l'arrivée de vos patients en situation de mobilité réduite.
-        icon: geo-alt
+        icon: map-pin
 
   - type: cta
-    background: false
     heading:
       surtitle: En savoir plus ?
       title: Valorisez l'excellence de votre clinique en ligne
@@ -50,10 +50,11 @@ blocks:
         text: Nous contacter
 
   - type: faq
+    ui:
+      theme: light
     heading:
       surtitle: FAQ
       title: Questions sur la création de site pour cliniques
-    background: true
     items:
       - summary: Comment rassurer les patients sur la qualité de la clinique ?
         text: En présentant vos certifications, votre équipe médicale et en fournissant des informations claires sur les parcours de soin.
