@@ -20,27 +20,27 @@ hero:
 blocks:
 
   - type: informations
+    ui:
+      column: 4
     heading:
       surtitle: Précision et confiance
       title: Contenu de votre site dentaire
       text: Présentez vos soins dentaires, votre plateau technique et votre équipe pour rassurer vos patients.
-    column: 4
     items:
       - title: Présentation de l'équipe
         text: Mettez en avant vos praticiens (chirurgiens-dentistes, orthodontistes) et vos assistants pour créer un lien de confiance avec vos patients.
-        icon: people
+        icon: users
       - title: Soins et expertises
         text: Détaillez vos domaines d'intervention (implantologie, parodontologie, orthodontie, soins conservateurs) pour informer précisément vos patients.
         icon: heart-pulse
       - title: Plateau technique
         text: Présentez votre matériel de pointe (radiologie 3D, scanner intra-oral) pour valoriser la qualité de vos soins.
-        icon: display
+        icon: monitor
       - title: Informations d'accès
         text: Localisation, accès PMR, parkings…
-        icon: geo-alt
+        icon: map-pin
 
   - type: cta
-    background: false
     heading:
       surtitle: En savoir plus ?
       title: Envie d’avoir un site moderne pour votre cabinet dentaire ?
@@ -51,8 +51,9 @@ blocks:
         text: Nous contacter
 
   - type: figure
-    grid: medium
-    offset: center
+    ui:
+      grid: medium
+      offset: center
     heading:
       surtitle: Site Internet
       title: Exemple conçu avec Medicalify
@@ -64,10 +65,11 @@ blocks:
 
 
   - type: faq
+    ui:
+      theme: light
     heading:
       surtitle: FAQ
       title: Questions sur la création de site pour cabinet dentaire
-    background: true
     items:
       - summary: Pourquoi créer un site pour mon cabinet dentaire ?
         text: Un site internet permet de présenter vos soins, vos horaires et votre équipe. Il améliore votre référencement local pour attirer des patients dans votre zone géographique.

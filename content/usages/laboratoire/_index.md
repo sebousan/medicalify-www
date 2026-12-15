@@ -19,27 +19,27 @@ hero:
     src: https://res.cloudinary.com/uncinq/image/upload/v1759305747/website_fyqtjp.png
 blocks:
   - type: informations
+    ui:
+      column: 4
     heading:
       surtitle: Rigueur et accessibilité
       title: Votre laboratoire en ligne
       text: Donnez à vos patients toutes les informations utiles avant leur venue.
-    column: 4
     items:
       - title: Prélèvements et examens
         text: Analyses courantes, examens spécialisés, prélèvements à domicile... informez vos patients sur votre offre.
-        icon: clipboard2-pulse
+        icon: clipboard-plus
       - title: Horaires et sites
         text: Affichez les horaires et adresses de vos différents points de prélèvement.
-        icon: clock-history
+        icon: rotate-cw-clock
       - title: Préparation aux examens
         text: Jeûne, ordonnance, documents à apporter... guidez vos patients en amont de leur prélèvement.
-        icon: info-circle
+        icon: info
       - title: Informations pratiques
         text: Plan d'accès, parkings et accès PMR pour faciliter la venue de vos patients.
-        icon: geo-alt
+        icon: map-pin
 
   - type: cta
-    background: false
     heading:
       surtitle: En savoir plus ?
       title: Valorisez l'expertise de votre laboratoire
@@ -50,10 +50,11 @@ blocks:
         text: Nous contacter
 
   - type: faq
+    ui:
+      theme: light
     heading:
       surtitle: FAQ
       title: Questions sur la création de site pour laboratoire d'analyses
-    background: true
     items:
       - summary: Pourquoi créer un site pour mon laboratoire d'analyses ?
         text: Pour informer vos patients sur vos horaires, vos points de prélèvement et la préparation des examens, tout en améliorant votre référencement local.

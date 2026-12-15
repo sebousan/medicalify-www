@@ -19,27 +19,27 @@ hero:
     src: https://res.cloudinary.com/uncinq/image/upload/v1759305747/website_fyqtjp.png
 blocks:
   - type: informations
+    ui:
+      column: 4
     heading:
       surtitle: Soin et proximité
       title: Votre activité d'infirmier en ligne
       text: Présentez vos soins et votre zone d'intervention pour rassurer et attirer de nouveaux patients.
-    column: 4
     items:
       - title: Secteur d'intervention
         text: Affichez clairement votre zone de tournée pour être trouvé par les patients de votre secteur.
-        icon: geo-alt
+        icon: map-pin
       - title: Soins proposés
         text: Pansements, injections, perfusions, soins post-opératoires... détaillez vos prises en charge.
-        icon: clipboard2-pulse
+        icon: clipboard-plus
       - title: Soins à domicile
         text: Valorisez votre disponibilité et votre accompagnement des patients à domicile.
         icon: heart
       - title: Prise de contact
         text: Téléphone, formulaire... facilitez le premier contact avec les nouveaux patients.
-        icon: telephone
+        icon: phone
 
   - type: cta
-    background: false
     heading:
       surtitle: En savoir plus ?
       title: Développez votre patientèle d'infirmier libéral
@@ -50,10 +50,11 @@ blocks:
         text: Nous contacter
 
   - type: faq
+    ui:
+      theme: light
     heading:
       surtitle: FAQ
       title: Questions sur la création de site pour infirmier libéral
-    background: true
     items:
       - summary: Un infirmier libéral a-t-il besoin d'un site ?
         text: Oui, pour être trouvé par les nouveaux patients de votre secteur et afficher clairement votre zone d'intervention.

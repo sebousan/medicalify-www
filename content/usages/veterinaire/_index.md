@@ -19,27 +19,27 @@ hero:
     src: https://res.cloudinary.com/uncinq/image/upload/v1759305747/website_fyqtjp.png
 blocks:
   - type: informations
+    ui:
+      column: 4
     heading:
       surtitle: Soin animal
       title: Votre clinique vétérinaire en ligne
       text: Informez les propriétaires d'animaux sur vos soins et votre prise en charge.
-    column: 4
     items:
       - title: Soins et spécialités
         text: Médecine, chirurgie, dentisterie, imagerie, NAC... détaillez vos domaines d'intervention.
         icon: heart-pulse
       - title: Équipe et plateau technique
         text: Présentez vos vétérinaires, vos ASV et vos équipements (bloc, radiologie, laboratoire).
-        icon: people
+        icon: users
       - title: Urgences et gardes
         text: Indiquez vos modalités d'urgence et de garde pour orienter les propriétaires inquiets.
-        icon: clock-history
+        icon: rotate-cw-clock
       - title: Informations pratiques
         text: Horaires, plan d'accès et parking pour faciliter la venue de vos clients.
-        icon: geo-alt
+        icon: map-pin
 
   - type: cta
-    background: false
     heading:
       surtitle: En savoir plus ?
       title: Donnez de la visibilité à votre clinique vétérinaire
@@ -50,10 +50,11 @@ blocks:
         text: Nous contacter
 
   - type: faq
+    ui:
+      theme: light
     heading:
       surtitle: FAQ
       title: Questions sur la création de site pour vétérinaire
-    background: true
     items:
       - summary: Pourquoi créer un site pour ma clinique vétérinaire ?
         text: Pour présenter vos soins, vos horaires et vos modalités d'urgence, et être trouvé par les propriétaires d'animaux de votre secteur.
