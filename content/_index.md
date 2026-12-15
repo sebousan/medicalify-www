@@ -130,6 +130,8 @@ blocks:
 
 
   - type: faq
+    ui:
+      theme: light
     heading:
       surtitle: FAQ
       title: Questions fréquentes sur Medicalify
@@ -233,7 +235,7 @@ blocks:
 
   - type: cta
     ui:
-      theme: light
+      theme: highlight
     heading:
       surtitle: Et maintenant ?
       title: Prenez contact avec nous
