@@ -1,0 +1,9 @@
+# /llms-full.txt: this body, then the text of every page of the site
+body: |-
+  # Medicalify : texte complet du site
+
+  > Medicalify est une solution clé en main de création de site internet pour les professionnels de santé : cabinets médicaux et dentaires, kinésithérapeutes, ophtalmologues, infirmiers libéraux, cliniques, pharmacies, laboratoires d’analyses et vétérinaires. Sites statiques rapides et sécurisés (Hugo), espace d’administration orienté métier (Sveltia CMS), hébergement, maintenance et support technique inclus. Développé par Un Cinq, à Bordeaux (France).
+
+  Ce fichier reprend le texte de chaque page de https://www.medicalify.io/, FAQ comprises. Index : https://www.medicalify.io/llms.txt
+sections:
+  - /

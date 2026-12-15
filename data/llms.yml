@@ -1,0 +1,61 @@
+# /llms.txt, published by the theme (commons/llms.html)
+body: |-
+  # Medicalify
+
+  > Medicalify est une solution clé en main de création de site internet pour les professionnels de santé : cabinets médicaux et dentaires, kinésithérapeutes, ophtalmologues, infirmiers libéraux, cliniques, pharmacies, laboratoires d’analyses et vétérinaires. Sites statiques rapides et sécurisés (Hugo), espace d’administration orienté métier (Sveltia CMS), hébergement, maintenance et support technique inclus. Développé par Un Cinq, à Bordeaux (France).
+
+  Solution éco-conçue, accessible (conçue selon le RGAA) et respectueuse du RGPD : aucun cookie, aucun outil Google.
+
+  ## Pour qui
+
+  - [Cabinet dentaire et d’orthodontie](https://www.medicalify.io/usages/creation-site-internet-cabinet-dentaire-orthodontie/): Créez le site web professionnel de votre cabinet dentaire. Présentez vos soins, votre équipe et facilitez la prise de rendez-vous.
+  - [Cabinet médical](https://www.medicalify.io/usages/creation-site-internet-cabinet-medical/): Créez le site web professionnel de votre cabinet médical. Idéal pour médecins généralistes et spécialistes.
+  - [Cabinet d’ophtalmologie et orthoptiste](https://www.medicalify.io/usages/creation-site-internet-cabinet-ophtalmologie-orthoptiste/): Solution web dédiée aux ophtalmologues et orthoptistes pour une présentation claire de leurs services.
+  - [Cabinet de rééducation et kinésithérapie](https://www.medicalify.io/usages/creation-site-internet-cabinet-reeducation-kinesitherapie/): Solution web pour masseurs-kinésithérapeutes, ostéopathes et professionnels de la rééducation.
+  - [Clinique de chirurgie spécialisée](https://www.medicalify.io/usages/creation-site-internet-clinique-specialisee/): Solution web pour cliniques esthétiques, du sport, du dos et centres de chirurgie spécialisée.
+  - [Infirmier libéral](https://www.medicalify.io/usages/creation-site-internet-infirmier-liberal/): Créez le site web de votre activité d'infirmier libéral. Secteur d'intervention, soins à domicile et prise de contact simplifiée.
+  - [Laboratoire d'analyses médicales](https://www.medicalify.io/usages/creation-site-internet-laboratoire-analyses-medicales/): Créez le site web de votre laboratoire d'analyses médicales. Horaires, points de prélèvement, préparation aux examens et accès aux résultats.
+  - [Pharmacie d'officine](https://www.medicalify.io/usages/creation-site-internet-pharmacie/): Créez le site web professionnel de votre pharmacie. Horaires de garde, services (click & collect, livraison) et conseils santé pour votre patientèle locale.
+  - [Cabinet et clinique vétérinaire](https://www.medicalify.io/usages/creation-site-internet-veterinaire/): Créez le site web de votre cabinet ou clinique vétérinaire. Présentez vos soins, vos horaires, la gestion des urgences et rassurez les propriétaires d'animaux.
+
+  ## Fonctionnalités
+
+  - Espace d’administration orienté métier : cabinet, praticiens, soins et spécialités, actualités, publications
+  - Pack Associés : une fiche par praticien (spécialités, diplômes) ; Pack International : plusieurs cabinets ou sites, chacun avec son adresse et ses contacts
+  - Prise de rendez-vous par un lien vers le service du cabinet (Doctolib, Maiia, Keldoc…) ; le site n’a pas vocation à recueillir des données de santé
+  - Données structurées schema.org selon la profession (MedicalClinic, Physician, Dentist, Pharmacy, Physiotherapy, DiagnosticLab, VeterinaryCare…) et diplômes des praticiens (hasCredential)
+  - Sites précompilés, sans base de données ni extension à mettre à jour : beaucoup moins exposés au piratage qu’un site WordPress
+  - Accessibilité conçue selon le RGAA, éco-conception, aucun cookie
+  - Options (10 € HT par mois chacune) : site multilingue, images sur CDN, statistiques de visite Plausible (sans cookie)
+
+  ## Tarifs
+
+  - Installation à partir de 1 800 € HT : thème aux couleurs du client, personnalisation de l’espace d’administration, configuration du nom de domaine
+  - Pack Indépendant : 39 € HT par mois
+  - Pack Associés : 69 € HT par mois (ajoute l’équipe)
+  - Pack International : 99 € HT par mois (plusieurs lieux)
+  - Abonnement mensuel ou annuel, résiliable à tout moment ; nom de domaine au nom du client ; contenus remis gratuitement sur demande dans les 30 jours, en formats ouverts
+  - [Tarifs et forfaits](https://www.medicalify.io/tarifs/)
+
+  ## Avantages
+
+  - [CMS orienté métier](https://www.medicalify.io/les-avantages/cms-oriente-metier/)
+  - [Performance et éco-conception](https://www.medicalify.io/les-avantages/eco-conception/)
+  - [Sécurité](https://www.medicalify.io/les-avantages/securite-maximale/)
+  - [Accessibilité](https://www.medicalify.io/les-avantages/accessible-a-tous/)
+  - [Référencement](https://www.medicalify.io/les-avantages/referencement-soigne/)
+  - [Infrastructure](https://www.medicalify.io/les-avantages/infrastructure/)
+
+  ## Contact
+
+  - E-mail : medicalify@uncinq.dev
+  - Téléphone : +33 6 78 85 86 04
+  - Medicalify est développé par Un Cinq, à Bordeaux (France), pour des clients en France et à l’international.
+  - [Contact, démonstration et devis](https://www.medicalify.io/contact/)
+
+  ## Optional
+
+  - [Texte complet du site](https://www.medicalify.io/llms-full.txt): toutes les pages, FAQ comprises
+  - [Conditions générales de vente](https://www.medicalify.io/cgv/)
+  - [Mentions légales](https://www.medicalify.io/mentions-legales/)
+  - [Politique de confidentialité](https://www.medicalify.io/politique-de-confidentialite/)

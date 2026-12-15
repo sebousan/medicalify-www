@@ -43,7 +43,7 @@ blocks:
       src: https://res.cloudinary.com/uncinq/image/upload/v1758116615/205.OK_zdg2ue.svg
     cta:
       text: Créer un site internet pour cabinet d’ophtalmologie
-      url: ./creation-site-internet-cabinet-ophtalmologie/
+      url: ./creation-site-internet-cabinet-ophtalmologie-orthoptiste/
   - type: editorial
     ui:
       direction: ltr

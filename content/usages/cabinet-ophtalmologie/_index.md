@@ -70,17 +70,17 @@ blocks:
       - summary: Mon cabinet sera-t-il visible sur Google ?
         text: Oui, nous optimisons votre site pour le référencement local afin de renforcer votre présence sur les moteurs de recherche.
       - summary: Mon cabinet pourra-t-il être trouvé via les intelligences artificielles (ChatGPT, etc.) ?
-        text: "Oui. De plus en plus de patients posent leurs questions à des assistants comme ChatGPT, Gemini ou Perplexity plutôt que sur un moteur de recherche classique. Nous structurons votre site pour qu'il soit bien compris et recommandé par ces intelligences artificielles : c'est ce qu'on appelle le GEO (optimisation pour les moteurs génératifs)."
+        text: "Oui. De plus en plus de patients posent leurs questions à des assistants comme ChatGPT, Gemini ou Perplexity plutôt que sur un moteur de recherche classique. Nous structurons votre site, avec des données structurées adaptées à votre profession, pour que ces intelligences artificielles le comprennent bien, sans pouvoir garantir qu’elles le citent : c'est ce qu'on appelle le GEO (optimisation pour les moteurs génératifs)."
       - summary: Un site internet est-il autorisé par mon Ordre professionnel ?
         text: Oui. Depuis 2020, les professionnels de santé peuvent disposer d'un site d'information. Nous concevons des sites informatifs et non publicitaires, conformes aux règles déontologiques (information loyale, sans comparaison ni promotion commerciale).
       - summary: Mon site sera-t-il conforme au RGPD ?
-        text: Oui. Formulaire de contact sécurisé, gestion des cookies, mentions légales et politique de confidentialité sont prévus pour respecter la réglementation sur les données personnelles.
+        text: "Un site Medicalify est conçu pour l’être : **aucun cookie** et aucun outil Google. Un Cinq agit comme sous-traitant au sens du RGPD ; vous publiez vos mentions légales et votre politique de confidentialité, à partir des modèles fournis."
       - summary: Combien de temps faut-il pour mettre mon site en ligne ?
-        text: Une fois vos informations réunies, votre site peut être en ligne en quelques jours seulement.
+        text: "Le délai figure dans le devis : il dépend du pack, des options et de la remise de vos contenus. Avant la mise en ligne, vous disposez de 8 jours ouvrés pour valider votre site."
       - summary: L'hébergement et le nom de domaine sont-ils inclus ?
-        text: Oui, nous gérons l'hébergement, le nom de domaine (vous restez propriétaire de celui-ci) et la maintenance technique pour que vous n'ayez à vous occuper de rien.
-      - summary: Puis-je afficher mes avis Google sur le site ?
-        text: Oui, vos avis patients peuvent être mis en avant pour renforcer la confiance des nouveaux visiteurs.
+        text: "L’hébergement, la maintenance et le support technique sont inclus dans l’abonnement. Le nom de domaine est enregistré à votre nom, vous en restez seul titulaire ; ses frais d’enregistrement et de renouvellement restent à votre charge, sauf mention contraire du devis."
+      - summary: Puis-je afficher des avis de patients sur le site ?
+        text: "Les règles déontologiques de votre profession encadrent les avis et témoignages de patients : vérifiez auprès de votre Ordre ce qui est permis avant d’en publier. Le site n’affiche que les contenus que vous choisissez d’y mettre."
       - summary: Puis-je distinguer les consultations d'ophtalmologie et d'orthoptie ?
         text: Oui, vous pouvez présenter séparément les actes de l'ophtalmologue et les bilans orthoptiques afin d'orienter chaque patient vers la bonne consultation.
 ---
